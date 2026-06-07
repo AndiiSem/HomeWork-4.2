@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.table{
+
+    text-align: center;
+    margin: 100px auto;
+    border: 1px solid black;
+
+}
+
+.title{
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.headInfo{
+    font-size: 30px;
+    
+}
+
+.HedaerInfo{
+    border: 1px solid black;
+
+}
+
+
+
+.classesInfo{
+    border: 1px solid black;
+}
+
+.InfoBegin{
+    padding: 10px 0 10px 0;
+}
+
+.class{
+     padding: 5px 0 20px 0;
+}
+
+
+
